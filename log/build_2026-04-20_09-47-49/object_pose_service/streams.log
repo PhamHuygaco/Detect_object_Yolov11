@@ -1,0 +1,53 @@
+[0.440s] Invoking command in '/home/huypq42/cp4_ws/src/object_pose_service': PYTHONPATH=/home/huypq42/cp4_ws/build/object_pose_service/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/huypq42/cp4_ws/install/object_pose_service/lib/python3.10/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py egg_info --egg-base ../../build/object_pose_service build --build-base /home/huypq42/cp4_ws/build/object_pose_service/build install --record /home/huypq42/cp4_ws/build/object_pose_service/install.log --single-version-externally-managed install_data
+[0.591s] running egg_info
+[0.591s] creating ../../build/object_pose_service/object_pose_service.egg-info
+[0.592s] writing ../../build/object_pose_service/object_pose_service.egg-info/PKG-INFO
+[0.592s] writing dependency_links to ../../build/object_pose_service/object_pose_service.egg-info/dependency_links.txt
+[0.592s] writing entry points to ../../build/object_pose_service/object_pose_service.egg-info/entry_points.txt
+[0.592s] writing requirements to ../../build/object_pose_service/object_pose_service.egg-info/requires.txt
+[0.592s] writing top-level names to ../../build/object_pose_service/object_pose_service.egg-info/top_level.txt
+[0.592s] writing manifest file '../../build/object_pose_service/object_pose_service.egg-info/SOURCES.txt'
+[0.593s] reading manifest file '../../build/object_pose_service/object_pose_service.egg-info/SOURCES.txt'
+[0.593s] writing manifest file '../../build/object_pose_service/object_pose_service.egg-info/SOURCES.txt'
+[0.593s] running build
+[0.593s] running build_py
+[0.593s] creating /home/huypq42/cp4_ws/build/object_pose_service/build
+[0.593s] creating /home/huypq42/cp4_ws/build/object_pose_service/build/lib
+[0.593s] creating /home/huypq42/cp4_ws/build/object_pose_service/build/lib/object_pose_service
+[0.593s] copying object_pose_service/realsense_camera copy.py -> /home/huypq42/cp4_ws/build/object_pose_service/build/lib/object_pose_service
+[0.593s] copying object_pose_service/realsense_camera.py -> /home/huypq42/cp4_ws/build/object_pose_service/build/lib/object_pose_service
+[0.593s] copying object_pose_service/yolo_detector.py -> /home/huypq42/cp4_ws/build/object_pose_service/build/lib/object_pose_service
+[0.594s] copying object_pose_service/pose_estimators.py -> /home/huypq42/cp4_ws/build/object_pose_service/build/lib/object_pose_service
+[0.594s] copying object_pose_service/perception_node.py -> /home/huypq42/cp4_ws/build/object_pose_service/build/lib/object_pose_service
+[0.594s] copying object_pose_service/__init__.py -> /home/huypq42/cp4_ws/build/object_pose_service/build/lib/object_pose_service
+[0.594s] running install
+[0.594s] running install_lib
+[0.594s] creating /home/huypq42/cp4_ws/install/object_pose_service/lib/python3.10/site-packages/object_pose_service
+[0.594s] copying /home/huypq42/cp4_ws/build/object_pose_service/build/lib/object_pose_service/realsense_camera copy.py -> /home/huypq42/cp4_ws/install/object_pose_service/lib/python3.10/site-packages/object_pose_service
+[0.594s] copying /home/huypq42/cp4_ws/build/object_pose_service/build/lib/object_pose_service/realsense_camera.py -> /home/huypq42/cp4_ws/install/object_pose_service/lib/python3.10/site-packages/object_pose_service
+[0.594s] copying /home/huypq42/cp4_ws/build/object_pose_service/build/lib/object_pose_service/yolo_detector.py -> /home/huypq42/cp4_ws/install/object_pose_service/lib/python3.10/site-packages/object_pose_service
+[0.594s] copying /home/huypq42/cp4_ws/build/object_pose_service/build/lib/object_pose_service/pose_estimators.py -> /home/huypq42/cp4_ws/install/object_pose_service/lib/python3.10/site-packages/object_pose_service
+[0.594s] copying /home/huypq42/cp4_ws/build/object_pose_service/build/lib/object_pose_service/perception_node.py -> /home/huypq42/cp4_ws/install/object_pose_service/lib/python3.10/site-packages/object_pose_service
+[0.594s] copying /home/huypq42/cp4_ws/build/object_pose_service/build/lib/object_pose_service/__init__.py -> /home/huypq42/cp4_ws/install/object_pose_service/lib/python3.10/site-packages/object_pose_service
+[0.595s] byte-compiling /home/huypq42/cp4_ws/install/object_pose_service/lib/python3.10/site-packages/object_pose_service/realsense_camera copy.py to realsense_camera copy.cpython-310.pyc
+[0.596s] byte-compiling /home/huypq42/cp4_ws/install/object_pose_service/lib/python3.10/site-packages/object_pose_service/realsense_camera.py to realsense_camera.cpython-310.pyc
+[0.597s] byte-compiling /home/huypq42/cp4_ws/install/object_pose_service/lib/python3.10/site-packages/object_pose_service/yolo_detector.py to yolo_detector.cpython-310.pyc
+[0.597s] byte-compiling /home/huypq42/cp4_ws/install/object_pose_service/lib/python3.10/site-packages/object_pose_service/pose_estimators.py to pose_estimators.cpython-310.pyc
+[0.599s] byte-compiling /home/huypq42/cp4_ws/install/object_pose_service/lib/python3.10/site-packages/object_pose_service/perception_node.py to perception_node.cpython-310.pyc
+[0.600s] byte-compiling /home/huypq42/cp4_ws/install/object_pose_service/lib/python3.10/site-packages/object_pose_service/__init__.py to __init__.cpython-310.pyc
+[0.601s] running install_data
+[0.601s] creating /home/huypq42/cp4_ws/install/object_pose_service/share/ament_index
+[0.601s] creating /home/huypq42/cp4_ws/install/object_pose_service/share/ament_index/resource_index
+[0.601s] creating /home/huypq42/cp4_ws/install/object_pose_service/share/ament_index/resource_index/packages
+[0.601s] copying resource/object_pose_service -> /home/huypq42/cp4_ws/install/object_pose_service/share/ament_index/resource_index/packages
+[0.601s] copying package.xml -> /home/huypq42/cp4_ws/install/object_pose_service/share/object_pose_service
+[0.601s] creating /home/huypq42/cp4_ws/install/object_pose_service/share/object_pose_service/launch
+[0.601s] copying launch/perception.launch.py -> /home/huypq42/cp4_ws/install/object_pose_service/share/object_pose_service/launch
+[0.601s] creating /home/huypq42/cp4_ws/install/object_pose_service/share/object_pose_service/config
+[0.601s] copying config/cameras.yaml -> /home/huypq42/cp4_ws/install/object_pose_service/share/object_pose_service/config
+[0.601s] running install_egg_info
+[0.602s] Copying ../../build/object_pose_service/object_pose_service.egg-info to /home/huypq42/cp4_ws/install/object_pose_service/lib/python3.10/site-packages/object_pose_service-1.0.0-py3.10.egg-info
+[0.602s] running install_scripts
+[0.613s] Installing perception_node script to /home/huypq42/cp4_ws/install/object_pose_service/lib/object_pose_service
+[0.613s] writing list of installed files to '/home/huypq42/cp4_ws/build/object_pose_service/install.log'
+[0.627s] Invoked command in '/home/huypq42/cp4_ws/src/object_pose_service' returned '0': PYTHONPATH=/home/huypq42/cp4_ws/build/object_pose_service/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/huypq42/cp4_ws/install/object_pose_service/lib/python3.10/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py egg_info --egg-base ../../build/object_pose_service build --build-base /home/huypq42/cp4_ws/build/object_pose_service/build install --record /home/huypq42/cp4_ws/build/object_pose_service/install.log --single-version-externally-managed install_data

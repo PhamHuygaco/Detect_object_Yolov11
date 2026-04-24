@@ -1,0 +1,24 @@
+[0.457s] Invoking command in '/home/huypq42/cp4_ws/src/object_pose_service': CMAKE_PREFIX_PATH=/home/huypq42/cp4_ws/install/object_pose_interfaces:/home/huypq42/cp3_ws/install/object_pose_interfaces:/home/huypq42/cp2_ws/install/object_pose_interfaces LD_LIBRARY_PATH=/home/huypq42/cp4_ws/install/object_pose_interfaces/lib:/home/huypq42/cp3_ws/install/object_pose_interfaces/lib:/home/huypq42/cp2_ws/install/object_pose_interfaces/lib:/usr/local/cuda-12.8/lib64:/usr/lib/x86_64-linux-gnu/gazebo-11/plugins:/opt/ros/humble/opt/rviz_ogre_vendor/lib:/opt/ros/humble/lib/x86_64-linux-gnu:/opt/ros/humble/lib:/home/huypq42/anaconda3/lib:/lib PYTHONPATH=/home/huypq42/cp4_ws/build/object_pose_service/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/huypq42/cp4_ws/install/object_pose_service/lib/python3.10/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py egg_info --egg-base ../../build/object_pose_service build --build-base /home/huypq42/cp4_ws/build/object_pose_service/build install --record /home/huypq42/cp4_ws/build/object_pose_service/install.log --single-version-externally-managed install_data
+[0.614s] running egg_info
+[0.614s] writing ../../build/object_pose_service/object_pose_service.egg-info/PKG-INFO
+[0.614s] writing dependency_links to ../../build/object_pose_service/object_pose_service.egg-info/dependency_links.txt
+[0.615s] writing entry points to ../../build/object_pose_service/object_pose_service.egg-info/entry_points.txt
+[0.615s] writing requirements to ../../build/object_pose_service/object_pose_service.egg-info/requires.txt
+[0.615s] writing top-level names to ../../build/object_pose_service/object_pose_service.egg-info/top_level.txt
+[0.616s] reading manifest file '../../build/object_pose_service/object_pose_service.egg-info/SOURCES.txt'
+[0.616s] writing manifest file '../../build/object_pose_service/object_pose_service.egg-info/SOURCES.txt'
+[0.616s] running build
+[0.616s] running build_py
+[0.616s] copying object_pose_service/perception_node.py -> /home/huypq42/cp4_ws/build/object_pose_service/build/lib/object_pose_service
+[0.616s] running install
+[0.617s] running install_lib
+[0.617s] copying /home/huypq42/cp4_ws/build/object_pose_service/build/lib/object_pose_service/perception_node.py -> /home/huypq42/cp4_ws/install/object_pose_service/lib/python3.10/site-packages/object_pose_service
+[0.617s] byte-compiling /home/huypq42/cp4_ws/install/object_pose_service/lib/python3.10/site-packages/object_pose_service/perception_node.py to perception_node.cpython-310.pyc
+[0.619s] running install_data
+[0.619s] running install_egg_info
+[0.620s] removing '/home/huypq42/cp4_ws/install/object_pose_service/lib/python3.10/site-packages/object_pose_service-1.0.0-py3.10.egg-info' (and everything under it)
+[0.620s] Copying ../../build/object_pose_service/object_pose_service.egg-info to /home/huypq42/cp4_ws/install/object_pose_service/lib/python3.10/site-packages/object_pose_service-1.0.0-py3.10.egg-info
+[0.621s] running install_scripts
+[0.632s] Installing perception_node script to /home/huypq42/cp4_ws/install/object_pose_service/lib/object_pose_service
+[0.632s] writing list of installed files to '/home/huypq42/cp4_ws/build/object_pose_service/install.log'
+[0.645s] Invoked command in '/home/huypq42/cp4_ws/src/object_pose_service' returned '0': CMAKE_PREFIX_PATH=/home/huypq42/cp4_ws/install/object_pose_interfaces:/home/huypq42/cp3_ws/install/object_pose_interfaces:/home/huypq42/cp2_ws/install/object_pose_interfaces LD_LIBRARY_PATH=/home/huypq42/cp4_ws/install/object_pose_interfaces/lib:/home/huypq42/cp3_ws/install/object_pose_interfaces/lib:/home/huypq42/cp2_ws/install/object_pose_interfaces/lib:/usr/local/cuda-12.8/lib64:/usr/lib/x86_64-linux-gnu/gazebo-11/plugins:/opt/ros/humble/opt/rviz_ogre_vendor/lib:/opt/ros/humble/lib/x86_64-linux-gnu:/opt/ros/humble/lib:/home/huypq42/anaconda3/lib:/lib PYTHONPATH=/home/huypq42/cp4_ws/build/object_pose_service/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/huypq42/cp4_ws/install/object_pose_service/lib/python3.10/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py egg_info --egg-base ../../build/object_pose_service build --build-base /home/huypq42/cp4_ws/build/object_pose_service/build install --record /home/huypq42/cp4_ws/build/object_pose_service/install.log --single-version-externally-managed install_data

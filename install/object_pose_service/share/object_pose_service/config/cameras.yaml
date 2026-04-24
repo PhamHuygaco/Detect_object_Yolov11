@@ -1,0 +1,211 @@
+# cameras.yaml
+# ──────────────────────────────────────────────────────────────
+# Extrinsic config per camera:
+#   use_extrinsic  : true/false
+#   T_cam_to_robot : 4x4 matrix (camera optical → tf_end_frame)
+#   tf_end_frame   : TF frame that T_cam_to_robot outputs to
+#   tf_base_frame  : TF frame to transform into (final output)
+#
+# When use_extrinsic=true:
+#   1. deproject pixel → camera frame
+#   2. T_cam_to_robot → tf_end_frame
+#   3. TF lookup tf_base_frame ← tf_end_frame → final output
+#
+# When use_extrinsic=false:
+#   Output stays in camera optical frame
+# ──────────────────────────────────────────────────────────────
+
+# ══════════════════════════════════════════════════════════════
+# YOLO model
+# ══════════════════════════════════════════════════════════════
+yolo:
+  model_path: "best.pt"
+  conf_threshold: 0.25
+  iou_threshold: 0.50
+  imgsz: 640
+
+label_routing:
+  medical-box: "MEDICAL_BOX"
+  medical-box-small: "MEDICAL_BOX_SMALL"
+  block: "BLOCK"
+  block1: "BLOCK"
+  block2: "BLOCK"
+  saline_bottle: "BOTTLE"
+
+depth_offsets:
+  "409122274843": { dx: 0, dy: 0 }
+  "409122273208": { dx: 0, dy: 0 }
+  "333422300988": { dx: 0, dy: 0 }
+
+# ══════════════════════════════════════════════════════════════
+# D455 TOP CAMERA
+# ══════════════════════════════════════════════════════════════
+top_cam:
+  enabled: true
+  serial_number: "333422300988"
+  camera_name: "D455_TOP"
+  camera_frame: "d455_color_optical_frame"
+  width: 640
+  height: 480
+  fps: 30
+  depth_width: 640
+  depth_height: 480
+  min_depth: 0.10
+  max_depth: 2.50
+
+  use_yaml_intrinsics: false
+  fx: 385.6772
+  fy: 385.2021
+  cx: 322.9832
+  cy: 246.7485
+
+  distortion_model: "inverse_brown_conrady"
+  distortion_coeffs:
+    - -0.0555838868021965
+    -  0.0664721205830574
+    - -0.0010932903969660401
+    -  0.00036389328306540847
+    - -0.021627277135849
+
+  depth_filters: false
+  center_depth_window_px: 7
+
+  use_extrinsic: false
+  tf_end_frame: "base_link"
+  tf_base_frame: "base_link"
+  T_cam_to_robot:
+    - [1.0, 0.0, 0.0, 0.0]
+    - [0.0, 1.0, 0.0, 0.0]
+    - [0.0, 0.0, 1.0, 0.0]
+    - [0.0, 0.0, 0.0, 1.0]
+
+# ══════════════════════════════════════════════════════════════
+# D405 INHAND LEFT (serial 409122273208)
+# ══════════════════════════════════════════════════════════════
+inhand_cam_left:
+  enabled: true
+  serial_number: "409122273208"
+  camera_name: "D405_INHAND_LEFT"
+  camera_frame: "d405_left_color_optical_frame"
+  width: 640
+  height: 480
+  fps: 30
+  depth_width: 640
+  depth_height: 480
+  min_depth: 0.02
+  max_depth: 1.50
+
+  use_yaml_intrinsics: false
+  fx: 434.5424
+  fy: 433.2803
+  cx: 314.1763
+  cy: 240.1461
+
+  distortion_model: "inverse_brown_conrady"
+  distortion_coeffs:
+    - -0.052352651953697205
+    -  0.05948123708367348
+    - -0.00010252510401187465
+    -  0.0003680874942801893
+    - -0.01976553350687027
+
+  depth_filters: true
+  spatial_iters: 2
+  spatial_alpha: 0.5
+  spatial_delta: 20
+  temporal_alpha: 0.4
+  hole_fill_mode: 1
+  center_depth_window_px: 5
+
+  # TODO: calibrate left arm
+  use_extrinsic: false
+  tf_end_frame: "forearm_l"
+  tf_base_frame: "base_link"
+  T_cam_to_robot:
+    - [1.0, 0.0, 0.0, 0.0]
+    - [0.0, 1.0, 0.0, 0.0]
+    - [0.0, 0.0, 1.0, 0.0]
+    - [0.0, 0.0, 0.0, 1.0]
+
+# ══════════════════════════════════════════════════════════════
+# D405 INHAND RIGHT (serial 409122274843) — CALIBRATED
+# ══════════════════════════════════════════════════════════════
+inhand_cam_right:
+  enabled: true
+  serial_number: "409122274843"
+  camera_name: "D405_INHAND_RIGHT"
+  camera_frame: "d405_right_color_optical_frame"
+  width: 640
+  height: 480
+  fps: 30
+  depth_width: 640
+  depth_height: 480
+  min_depth: 0.02
+  max_depth: 1.50
+
+  use_yaml_intrinsics: true
+  fx: 433.3212
+  fy: 432.1812
+  cx: 315.0493
+  cy: 240.4736
+
+  distortion_model: "inverse_brown_conrady"
+  distortion_coeffs:
+    - -0.05348621681332588
+    -  0.05855848267674446
+    - -0.0005445872084635
+    - -0.00009169048280455172
+    - -0.019215544685721397
+
+  depth_filters: true
+  spatial_iters: 2
+  spatial_alpha: 0.5
+  spatial_delta: 20
+  temporal_alpha: 0.4
+  hole_fill_mode: 1
+  center_depth_window_px: 5
+
+  # CALIBRATED: camera optical → forearm_r → base_link via TF
+  # optimize_handeye.py, 30 poses, 18.8mm max deviation
+  use_extrinsic: true
+  tf_end_frame: "forearm_r"
+  tf_base_frame: "base_link"
+  T_cam_to_robot:
+    - [-0.99958,    -0.00646439,  0.02824936, -0.01038695]
+    - [-0.02803542, -0.03108634, -0.99912344, -0.22020065]
+    - [ 0.00733689, -0.9994958,   0.03089205,  0.12231286]
+    - [ 0.0,         0.0,         0.0,         1.0]
+
+# ══════════════════════════════════════════════════════════════
+# Pose estimator parameters
+# ══════════════════════════════════════════════════════════════
+
+pose_block:
+  depth_inlier_tol_m: 0.020       # V2: relaxed from 0.015 for inhand
+  min_points: 50
+  depth_weight_sigma: 12.0        # V2: Gaussian-weighted depth σ (px)
+  depth_zscore_thresh: 2.5        # V2: MAD outlier rejection threshold
+
+pose_medical_box:
+  ransac_iters: 50
+  ransac_tol_m: 0.003
+  ransac_iters_inhand: 80         # V2: more iters for inhand (noisy)
+  ransac_tol_inhand_m: 0.006      # V2: relaxed for hand vibration
+  min_corners: 4
+  corner_quality_top: 0.20        # V2: raised from 0.1
+  corner_quality_inhand: 0.12     # V2: raised from 0.05
+  corner_min_dist_top: 15
+  corner_min_dist_inhand: 10
+  corner_margin_px: 5             # V2: filter corners inside contour
+  depth_weight_sigma: 15.0
+  fallback_z_tol_m: 0.015
+
+pose_bottle:
+  cap_ratio: 0.12
+  bottom_ratio: 0.08
+  edge_depth_band_px: 8
+  edge_depth_min_pts: 30
+  depth_inlier_tol_m: 0.03
+  min_mask_area: 500
+  edge_band_scale: 0.04           # V2: adaptive band scale factor
+  depth_weight_sigma: 10.0        # V2: Gaussian-weighted depth σ (px)

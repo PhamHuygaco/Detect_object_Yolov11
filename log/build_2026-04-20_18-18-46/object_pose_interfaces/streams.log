@@ -1,0 +1,265 @@
+[0.008s] Invoking command in '/home/huypq42/cp4_ws/build/object_pose_interfaces': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/huypq42/cp4_ws/install/object_pose_service:/home/huypq42/cp3_ws/install/object_pose_service:/home/huypq42/cp2_ws/install/object_pose_service:/opt/ros/humble CONDA_PROMPT_MODIFIER=(base) /usr/bin/cmake --build /home/huypq42/cp4_ws/build/object_pose_interfaces -- -j20 -l20
+[0.009s] /usr/bin/cmake: /home/huypq42/anaconda3/lib/libcurl.so.4: no version information available (required by /usr/bin/cmake)
+[0.015s] /usr/bin/cmake: /home/huypq42/anaconda3/lib/libcurl.so.4: no version information available (required by /usr/bin/cmake)
+[0.022s] /usr/bin/cmake: /home/huypq42/anaconda3/lib/libcurl.so.4: no version information available (required by /usr/bin/cmake)
+[0.030s] /usr/bin/cmake: /home/huypq42/anaconda3/lib/libcurl.so.4: no version information available (required by /usr/bin/cmake)
+[0.030s] /usr/bin/cmake: /home/huypq42/anaconda3/lib/libcurl.so.4: no version information available (required by /usr/bin/cmake)
+[0.031s] /usr/bin/cmake: /home/huypq42/anaconda3/lib/libcurl.so.4: no version information available (required by /usr/bin/cmake)
+[0.031s] /usr/bin/cmake: /home/huypq42/anaconda3/lib/libcurl.so.4: no version information available (required by /usr/bin/cmake)
+[0.035s] /usr/bin/cmake: /home/huypq42/anaconda3/lib/libcurl.so.4: no version information available (required by /usr/bin/cmake)
+[0.036s] /usr/bin/cmake: /home/huypq42/anaconda3/lib/libcurl.so.4: no version information available (required by /usr/bin/cmake)
+[0.037s] [  3%] Built target object_pose_interfaces__cpp
+[0.038s] /usr/bin/cmake: /home/huypq42/anaconda3/lib/libcurl.so.4: no version information available (required by /usr/bin/cmake)
+[0.038s] /usr/bin/cmake: /home/huypq42/anaconda3/lib/libcurl.so.4: no version information available (required by /usr/bin/cmake)
+[0.038s] [  6%] Built target object_pose_interfaces__rs
+[0.041s] [ 15%] Built target object_pose_interfaces__rosidl_generator_c
+[0.042s] /usr/bin/cmake: /home/huypq42/anaconda3/lib/libcurl.so.4: no version information available (required by /usr/bin/cmake)
+[0.043s] /usr/bin/cmake: /home/huypq42/anaconda3/lib/libcurl.so.4: no version information available (required by /usr/bin/cmake)
+[0.043s] /usr/bin/cmake: /home/huypq42/anaconda3/lib/libcurl.so.4: no version information available (required by /usr/bin/cmake)
+[0.045s] /usr/bin/cmake: /home/huypq42/anaconda3/lib/libcurl.so.4: no version information available (required by /usr/bin/cmake)
+[0.046s] /usr/bin/cmake: /home/huypq42/anaconda3/lib/libcurl.so.4: no version information available (required by /usr/bin/cmake)
+[0.046s] /usr/bin/cmake: /home/huypq42/anaconda3/lib/libcurl.so.4: no version information available (required by /usr/bin/cmake)
+[0.047s] /usr/bin/cmake: /home/huypq42/anaconda3/lib/libcurl.so.4: no version information available (required by /usr/bin/cmake)
+[0.049s] [ 15%] Built target ament_cmake_python_copy_object_pose_interfaces
+[0.053s] /usr/bin/cmake: /home/huypq42/anaconda3/lib/libcurl.so.4: no version information available (required by /usr/bin/cmake)
+[0.056s] /usr/bin/cmake: /home/huypq42/anaconda3/lib/libcurl.so.4: no version information available (required by /usr/bin/cmake)
+[0.056s] /usr/bin/cmake: /home/huypq42/anaconda3/lib/libcurl.so.4: no version information available (required by /usr/bin/cmake)
+[0.057s] /usr/bin/cmake: /home/huypq42/anaconda3/lib/libcurl.so.4: no version information available (required by /usr/bin/cmake)
+[0.057s] /usr/bin/cmake: /home/huypq42/anaconda3/lib/libcurl.so.4: no version information available (required by /usr/bin/cmake)
+[0.057s] [ 25%] Built target object_pose_interfaces__rosidl_typesupport_introspection_cpp
+[0.059s] /usr/bin/cmake: /home/huypq42/anaconda3/lib/libcurl.so.4: no version information available (required by /usr/bin/cmake)
+[0.060s] /usr/bin/cmake: /home/huypq42/anaconda3/lib/libcurl.so.4: no version information available (required by /usr/bin/cmake)
+[0.062s] [ 34%] Built target object_pose_interfaces__rosidl_typesupport_c
+[0.062s] [ 43%] Built target object_pose_interfaces__rosidl_typesupport_fastrtps_cpp
+[0.063s] [ 53%] Built target object_pose_interfaces__rosidl_typesupport_cpp
+[0.064s] [ 62%] Built target object_pose_interfaces__rosidl_typesupport_introspection_c
+[0.066s] [ 71%] Built target object_pose_interfaces__rosidl_typesupport_fastrtps_c
+[0.070s] /usr/bin/cmake: /home/huypq42/anaconda3/lib/libcurl.so.4: no version information available (required by /usr/bin/cmake)
+[0.076s] /usr/bin/cmake: /home/huypq42/anaconda3/lib/libcurl.so.4: no version information available (required by /usr/bin/cmake)
+[0.078s] [ 71%] Built target object_pose_interfaces
+[0.082s] /usr/bin/cmake: /home/huypq42/anaconda3/lib/libcurl.so.4: no version information available (required by /usr/bin/cmake)
+[0.090s] /usr/bin/cmake: /home/huypq42/anaconda3/lib/libcurl.so.4: no version information available (required by /usr/bin/cmake)
+[0.092s] [ 75%] Built target object_pose_interfaces__py
+[0.097s] /usr/bin/cmake: /home/huypq42/anaconda3/lib/libcurl.so.4: no version information available (required by /usr/bin/cmake)
+[0.104s] /usr/bin/cmake: /home/huypq42/anaconda3/lib/libcurl.so.4: no version information available (required by /usr/bin/cmake)
+[0.107s] [ 81%] Built target object_pose_interfaces__rosidl_generator_py
+[0.112s] /usr/bin/cmake: /home/huypq42/anaconda3/lib/libcurl.so.4: no version information available (required by /usr/bin/cmake)
+[0.112s] /usr/bin/cmake: /home/huypq42/anaconda3/lib/libcurl.so.4: no version information available (required by /usr/bin/cmake)
+[0.112s] /usr/bin/cmake: /home/huypq42/anaconda3/lib/libcurl.so.4: no version information available (required by /usr/bin/cmake)
+[0.119s] /usr/bin/cmake: /home/huypq42/anaconda3/lib/libcurl.so.4: no version information available (required by /usr/bin/cmake)
+[0.120s] /usr/bin/cmake: /home/huypq42/anaconda3/lib/libcurl.so.4: no version information available (required by /usr/bin/cmake)
+[0.120s] /usr/bin/cmake: /home/huypq42/anaconda3/lib/libcurl.so.4: no version information available (required by /usr/bin/cmake)
+[0.121s] [ 87%] Built target object_pose_interfaces__rosidl_typesupport_fastrtps_c__pyext
+[0.122s] [ 93%] Built target object_pose_interfaces__rosidl_typesupport_introspection_c__pyext
+[0.122s] [100%] Built target object_pose_interfaces__rosidl_typesupport_c__pyext
+[0.223s] running egg_info
+[0.223s] writing object_pose_interfaces.egg-info/PKG-INFO
+[0.223s] writing dependency_links to object_pose_interfaces.egg-info/dependency_links.txt
+[0.224s] writing top-level names to object_pose_interfaces.egg-info/top_level.txt
+[0.225s] reading manifest file 'object_pose_interfaces.egg-info/SOURCES.txt'
+[0.225s] writing manifest file 'object_pose_interfaces.egg-info/SOURCES.txt'
+[0.239s] /usr/bin/cmake: /home/huypq42/anaconda3/lib/libcurl.so.4: no version information available (required by /usr/bin/cmake)
+[0.242s] [100%] Built target ament_cmake_python_build_object_pose_interfaces_egg
+[0.245s] /usr/bin/cmake: /home/huypq42/anaconda3/lib/libcurl.so.4: no version information available (required by /usr/bin/cmake)
+[0.250s] Invoked command in '/home/huypq42/cp4_ws/build/object_pose_interfaces' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/huypq42/cp4_ws/install/object_pose_service:/home/huypq42/cp3_ws/install/object_pose_service:/home/huypq42/cp2_ws/install/object_pose_service:/opt/ros/humble CONDA_PROMPT_MODIFIER=(base) /usr/bin/cmake --build /home/huypq42/cp4_ws/build/object_pose_interfaces -- -j20 -l20
+[0.256s] Invoking command in '/home/huypq42/cp4_ws/build/object_pose_interfaces': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/huypq42/cp4_ws/install/object_pose_service:/home/huypq42/cp3_ws/install/object_pose_service:/home/huypq42/cp2_ws/install/object_pose_service:/opt/ros/humble CONDA_PROMPT_MODIFIER=(base) /usr/bin/cmake --build /home/huypq42/cp4_ws/build/object_pose_interfaces --target install -- -j20 -l20
+[0.258s] /usr/bin/cmake: /home/huypq42/anaconda3/lib/libcurl.so.4: no version information available (required by /usr/bin/cmake)
+[0.264s] /usr/bin/cmake: /home/huypq42/anaconda3/lib/libcurl.so.4: no version information available (required by /usr/bin/cmake)
+[0.270s] /usr/bin/cmake: /home/huypq42/anaconda3/lib/libcurl.so.4: no version information available (required by /usr/bin/cmake)
+[0.277s] /usr/bin/cmake: /home/huypq42/anaconda3/lib/libcurl.so.4: no version information available (required by /usr/bin/cmake)
+[0.278s] /usr/bin/cmake: /home/huypq42/anaconda3/lib/libcurl.so.4: no version information available (required by /usr/bin/cmake)
+[0.278s] /usr/bin/cmake: /home/huypq42/anaconda3/lib/libcurl.so.4: no version information available (required by /usr/bin/cmake)
+[0.278s] /usr/bin/cmake: /home/huypq42/anaconda3/lib/libcurl.so.4: no version information available (required by /usr/bin/cmake)
+[0.282s] /usr/bin/cmake: /home/huypq42/anaconda3/lib/libcurl.so.4: no version information available (required by /usr/bin/cmake)
+[0.284s] /usr/bin/cmake: /home/huypq42/anaconda3/lib/libcurl.so.4: no version information available (required by /usr/bin/cmake)
+[0.285s] /usr/bin/cmake: /home/huypq42/anaconda3/lib/libcurl.so.4: no version information available (required by /usr/bin/cmake)
+[0.285s] /usr/bin/cmake: /home/huypq42/anaconda3/lib/libcurl.so.4: no version information available (required by /usr/bin/cmake)
+[0.286s] [  3%] Built target object_pose_interfaces__rs
+[0.287s] /usr/bin/cmake: /home/huypq42/anaconda3/lib/libcurl.so.4: no version information available (required by /usr/bin/cmake)
+[0.287s] [ 12%] Built target object_pose_interfaces__rosidl_generator_c
+[0.287s] [ 15%] Built target object_pose_interfaces__cpp
+[0.289s] [ 15%] Built target ament_cmake_python_copy_object_pose_interfaces
+[0.293s] /usr/bin/cmake: /home/huypq42/anaconda3/lib/libcurl.so.4: no version information available (required by /usr/bin/cmake)
+[0.293s] /usr/bin/cmake: /home/huypq42/anaconda3/lib/libcurl.so.4: no version information available (required by /usr/bin/cmake)
+[0.293s] /usr/bin/cmake: /home/huypq42/anaconda3/lib/libcurl.so.4: no version information available (required by /usr/bin/cmake)
+[0.294s] /usr/bin/cmake: /home/huypq42/anaconda3/lib/libcurl.so.4: no version information available (required by /usr/bin/cmake)
+[0.294s] /usr/bin/cmake: /home/huypq42/anaconda3/lib/libcurl.so.4: no version information available (required by /usr/bin/cmake)
+[0.294s] /usr/bin/cmake: /home/huypq42/anaconda3/lib/libcurl.so.4: no version information available (required by /usr/bin/cmake)
+[0.296s] /usr/bin/cmake: /home/huypq42/anaconda3/lib/libcurl.so.4: no version information available (required by /usr/bin/cmake)
+[0.307s] /usr/bin/cmake: /home/huypq42/anaconda3/lib/libcurl.so.4: no version information available (required by /usr/bin/cmake)
+[0.307s] /usr/bin/cmake: /home/huypq42/anaconda3/lib/libcurl.so.4: no version information available (required by /usr/bin/cmake)
+[0.308s] /usr/bin/cmake: /home/huypq42/anaconda3/lib/libcurl.so.4: no version information available (required by /usr/bin/cmake)
+[0.308s] /usr/bin/cmake: /home/huypq42/anaconda3/lib/libcurl.so.4: no version information available (required by /usr/bin/cmake)
+[0.309s] /usr/bin/cmake: /home/huypq42/anaconda3/lib/libcurl.so.4: no version information available (required by /usr/bin/cmake)
+[0.309s] /usr/bin/cmake: /home/huypq42/anaconda3/lib/libcurl.so.4: no version information available (required by /usr/bin/cmake)
+[0.311s] [ 25%] Built target object_pose_interfaces__rosidl_typesupport_c
+[0.312s] [ 34%] Built target object_pose_interfaces__rosidl_typesupport_fastrtps_c
+[0.313s] [ 46%] Built target object_pose_interfaces__rosidl_typesupport_fastrtps_cpp
+[0.313s] [ 53%] Built target object_pose_interfaces__rosidl_typesupport_cpp
+[0.313s] [ 62%] Built target object_pose_interfaces__rosidl_typesupport_introspection_c
+[0.314s] [ 71%] Built target object_pose_interfaces__rosidl_typesupport_introspection_cpp
+[0.319s] /usr/bin/cmake: /home/huypq42/anaconda3/lib/libcurl.so.4: no version information available (required by /usr/bin/cmake)
+[0.326s] /usr/bin/cmake: /home/huypq42/anaconda3/lib/libcurl.so.4: no version information available (required by /usr/bin/cmake)
+[0.328s] [ 71%] Built target object_pose_interfaces
+[0.332s] /usr/bin/cmake: /home/huypq42/anaconda3/lib/libcurl.so.4: no version information available (required by /usr/bin/cmake)
+[0.338s] /usr/bin/cmake: /home/huypq42/anaconda3/lib/libcurl.so.4: no version information available (required by /usr/bin/cmake)
+[0.340s] [ 75%] Built target object_pose_interfaces__py
+[0.344s] /usr/bin/cmake: /home/huypq42/anaconda3/lib/libcurl.so.4: no version information available (required by /usr/bin/cmake)
+[0.352s] /usr/bin/cmake: /home/huypq42/anaconda3/lib/libcurl.so.4: no version information available (required by /usr/bin/cmake)
+[0.355s] [ 81%] Built target object_pose_interfaces__rosidl_generator_py
+[0.359s] /usr/bin/cmake: /home/huypq42/anaconda3/lib/libcurl.so.4: no version information available (required by /usr/bin/cmake)
+[0.359s] /usr/bin/cmake: /home/huypq42/anaconda3/lib/libcurl.so.4: no version information available (required by /usr/bin/cmake)
+[0.360s] /usr/bin/cmake: /home/huypq42/anaconda3/lib/libcurl.so.4: no version information available (required by /usr/bin/cmake)
+[0.367s] /usr/bin/cmake: /home/huypq42/anaconda3/lib/libcurl.so.4: no version information available (required by /usr/bin/cmake)
+[0.367s] /usr/bin/cmake: /home/huypq42/anaconda3/lib/libcurl.so.4: no version information available (required by /usr/bin/cmake)
+[0.367s] /usr/bin/cmake: /home/huypq42/anaconda3/lib/libcurl.so.4: no version information available (required by /usr/bin/cmake)
+[0.369s] [ 87%] Built target object_pose_interfaces__rosidl_typesupport_c__pyext
+[0.370s] [ 93%] Built target object_pose_interfaces__rosidl_typesupport_fastrtps_c__pyext
+[0.370s] [100%] Built target object_pose_interfaces__rosidl_typesupport_introspection_c__pyext
+[0.471s] running egg_info
+[0.471s] writing object_pose_interfaces.egg-info/PKG-INFO
+[0.472s] writing dependency_links to object_pose_interfaces.egg-info/dependency_links.txt
+[0.472s] writing top-level names to object_pose_interfaces.egg-info/top_level.txt
+[0.473s] reading manifest file 'object_pose_interfaces.egg-info/SOURCES.txt'
+[0.473s] writing manifest file 'object_pose_interfaces.egg-info/SOURCES.txt'
+[0.487s] /usr/bin/cmake: /home/huypq42/anaconda3/lib/libcurl.so.4: no version information available (required by /usr/bin/cmake)
+[0.490s] [100%] Built target ament_cmake_python_build_object_pose_interfaces_egg
+[0.493s] /usr/bin/cmake: /home/huypq42/anaconda3/lib/libcurl.so.4: no version information available (required by /usr/bin/cmake)
+[0.500s] /usr/bin/cmake: /home/huypq42/anaconda3/lib/libcurl.so.4: no version information available (required by /usr/bin/cmake)
+[0.503s] [36mInstall the project...[0m
+[0.505s] /usr/bin/cmake: /home/huypq42/anaconda3/lib/libcurl.so.4: no version information available (required by /usr/bin/cmake)
+[0.508s] -- Install configuration: ""
+[0.508s] -- Up-to-date: /home/huypq42/cp4_ws/install/object_pose_interfaces/share/ament_index/resource_index/rosidl_interfaces/object_pose_interfaces
+[0.508s] -- Up-to-date: /home/huypq42/cp4_ws/install/object_pose_interfaces/include/object_pose_interfaces/object_pose_interfaces
+[0.509s] -- Up-to-date: /home/huypq42/cp4_ws/install/object_pose_interfaces/include/object_pose_interfaces/object_pose_interfaces/msg
+[0.509s] -- Up-to-date: /home/huypq42/cp4_ws/install/object_pose_interfaces/include/object_pose_interfaces/object_pose_interfaces/msg/rosidl_generator_c__visibility_control.h
+[0.509s] -- Up-to-date: /home/huypq42/cp4_ws/install/object_pose_interfaces/include/object_pose_interfaces/object_pose_interfaces/srv
+[0.509s] -- Up-to-date: /home/huypq42/cp4_ws/install/object_pose_interfaces/include/object_pose_interfaces/object_pose_interfaces/srv/get_object_pose.h
+[0.509s] -- Up-to-date: /home/huypq42/cp4_ws/install/object_pose_interfaces/include/object_pose_interfaces/object_pose_interfaces/srv/detail
+[0.509s] -- Up-to-date: /home/huypq42/cp4_ws/install/object_pose_interfaces/include/object_pose_interfaces/object_pose_interfaces/srv/detail/get_object_pose__struct.h
+[0.509s] -- Up-to-date: /home/huypq42/cp4_ws/install/object_pose_interfaces/include/object_pose_interfaces/object_pose_interfaces/srv/detail/get_object_pose__functions.h
+[0.509s] -- Up-to-date: /home/huypq42/cp4_ws/install/object_pose_interfaces/include/object_pose_interfaces/object_pose_interfaces/srv/detail/get_object_pose__functions.c
+[0.509s] -- Up-to-date: /home/huypq42/cp4_ws/install/object_pose_interfaces/include/object_pose_interfaces/object_pose_interfaces/srv/detail/get_object_pose__type_support.h
+[0.509s] -- Up-to-date: /home/huypq42/cp4_ws/install/object_pose_interfaces/share/object_pose_interfaces/environment/library_path.sh
+[0.509s] -- Up-to-date: /home/huypq42/cp4_ws/install/object_pose_interfaces/share/object_pose_interfaces/environment/library_path.dsv
+[0.509s] -- Up-to-date: /home/huypq42/cp4_ws/install/object_pose_interfaces/lib/libobject_pose_interfaces__rosidl_generator_c.so
+[0.509s] -- Up-to-date: /home/huypq42/cp4_ws/install/object_pose_interfaces/include/object_pose_interfaces/object_pose_interfaces
+[0.509s] -- Up-to-date: /home/huypq42/cp4_ws/install/object_pose_interfaces/include/object_pose_interfaces/object_pose_interfaces/msg
+[0.509s] -- Up-to-date: /home/huypq42/cp4_ws/install/object_pose_interfaces/include/object_pose_interfaces/object_pose_interfaces/msg/rosidl_typesupport_fastrtps_c__visibility_control.h
+[0.509s] -- Up-to-date: /home/huypq42/cp4_ws/install/object_pose_interfaces/include/object_pose_interfaces/object_pose_interfaces/srv
+[0.509s] -- Up-to-date: /home/huypq42/cp4_ws/install/object_pose_interfaces/include/object_pose_interfaces/object_pose_interfaces/srv/detail
+[0.509s] -- Up-to-date: /home/huypq42/cp4_ws/install/object_pose_interfaces/include/object_pose_interfaces/object_pose_interfaces/srv/detail/get_object_pose__rosidl_typesupport_fastrtps_c.h
+[0.509s] -- Up-to-date: /home/huypq42/cp4_ws/install/object_pose_interfaces/lib/libobject_pose_interfaces__rosidl_typesupport_fastrtps_c.so
+[0.509s] -- Up-to-date: /home/huypq42/cp4_ws/install/object_pose_interfaces/include/object_pose_interfaces/object_pose_interfaces
+[0.509s] -- Up-to-date: /home/huypq42/cp4_ws/install/object_pose_interfaces/include/object_pose_interfaces/object_pose_interfaces/msg
+[0.509s] -- Up-to-date: /home/huypq42/cp4_ws/install/object_pose_interfaces/include/object_pose_interfaces/object_pose_interfaces/msg/rosidl_typesupport_introspection_c__visibility_control.h
+[0.509s] -- Up-to-date: /home/huypq42/cp4_ws/install/object_pose_interfaces/include/object_pose_interfaces/object_pose_interfaces/srv
+[0.509s] -- Up-to-date: /home/huypq42/cp4_ws/install/object_pose_interfaces/include/object_pose_interfaces/object_pose_interfaces/srv/detail
+[0.509s] -- Up-to-date: /home/huypq42/cp4_ws/install/object_pose_interfaces/include/object_pose_interfaces/object_pose_interfaces/srv/detail/get_object_pose__type_support.c
+[0.509s] -- Up-to-date: /home/huypq42/cp4_ws/install/object_pose_interfaces/include/object_pose_interfaces/object_pose_interfaces/srv/detail/get_object_pose__rosidl_typesupport_introspection_c.h
+[0.509s] -- Up-to-date: /home/huypq42/cp4_ws/install/object_pose_interfaces/lib/libobject_pose_interfaces__rosidl_typesupport_introspection_c.so
+[0.509s] -- Up-to-date: /home/huypq42/cp4_ws/install/object_pose_interfaces/lib/libobject_pose_interfaces__rosidl_typesupport_c.so
+[0.509s] -- Up-to-date: /home/huypq42/cp4_ws/install/object_pose_interfaces/include/object_pose_interfaces/object_pose_interfaces
+[0.509s] -- Up-to-date: /home/huypq42/cp4_ws/install/object_pose_interfaces/include/object_pose_interfaces/object_pose_interfaces/msg
+[0.509s] -- Up-to-date: /home/huypq42/cp4_ws/install/object_pose_interfaces/include/object_pose_interfaces/object_pose_interfaces/msg/rosidl_generator_cpp__visibility_control.hpp
+[0.509s] -- Up-to-date: /home/huypq42/cp4_ws/install/object_pose_interfaces/include/object_pose_interfaces/object_pose_interfaces/srv
+[0.509s] -- Up-to-date: /home/huypq42/cp4_ws/install/object_pose_interfaces/include/object_pose_interfaces/object_pose_interfaces/srv/get_object_pose.hpp
+[0.510s] -- Up-to-date: /home/huypq42/cp4_ws/install/object_pose_interfaces/include/object_pose_interfaces/object_pose_interfaces/srv/detail
+[0.510s] -- Up-to-date: /home/huypq42/cp4_ws/install/object_pose_interfaces/include/object_pose_interfaces/object_pose_interfaces/srv/detail/get_object_pose__builder.hpp
+[0.510s] -- Up-to-date: /home/huypq42/cp4_ws/install/object_pose_interfaces/include/object_pose_interfaces/object_pose_interfaces/srv/detail/get_object_pose__type_support.hpp
+[0.510s] -- Up-to-date: /home/huypq42/cp4_ws/install/object_pose_interfaces/include/object_pose_interfaces/object_pose_interfaces/srv/detail/get_object_pose__struct.hpp
+[0.510s] -- Up-to-date: /home/huypq42/cp4_ws/install/object_pose_interfaces/include/object_pose_interfaces/object_pose_interfaces/srv/detail/get_object_pose__traits.hpp
+[0.510s] -- Up-to-date: /home/huypq42/cp4_ws/install/object_pose_interfaces/include/object_pose_interfaces/object_pose_interfaces
+[0.510s] -- Up-to-date: /home/huypq42/cp4_ws/install/object_pose_interfaces/include/object_pose_interfaces/object_pose_interfaces/msg
+[0.510s] -- Up-to-date: /home/huypq42/cp4_ws/install/object_pose_interfaces/include/object_pose_interfaces/object_pose_interfaces/msg/rosidl_typesupport_fastrtps_cpp__visibility_control.h
+[0.510s] -- Up-to-date: /home/huypq42/cp4_ws/install/object_pose_interfaces/include/object_pose_interfaces/object_pose_interfaces/srv
+[0.510s] -- Up-to-date: /home/huypq42/cp4_ws/install/object_pose_interfaces/include/object_pose_interfaces/object_pose_interfaces/srv/detail
+[0.510s] -- Up-to-date: /home/huypq42/cp4_ws/install/object_pose_interfaces/include/object_pose_interfaces/object_pose_interfaces/srv/detail/get_object_pose__rosidl_typesupport_fastrtps_cpp.hpp
+[0.510s] -- Up-to-date: /home/huypq42/cp4_ws/install/object_pose_interfaces/include/object_pose_interfaces/object_pose_interfaces/srv/detail/dds_fastrtps
+[0.510s] -- Up-to-date: /home/huypq42/cp4_ws/install/object_pose_interfaces/lib/libobject_pose_interfaces__rosidl_typesupport_fastrtps_cpp.so
+[0.510s] -- Up-to-date: /home/huypq42/cp4_ws/install/object_pose_interfaces/include/object_pose_interfaces/object_pose_interfaces
+[0.510s] -- Up-to-date: /home/huypq42/cp4_ws/install/object_pose_interfaces/include/object_pose_interfaces/object_pose_interfaces/srv
+[0.510s] -- Up-to-date: /home/huypq42/cp4_ws/install/object_pose_interfaces/include/object_pose_interfaces/object_pose_interfaces/srv/detail
+[0.510s] -- Up-to-date: /home/huypq42/cp4_ws/install/object_pose_interfaces/include/object_pose_interfaces/object_pose_interfaces/srv/detail/get_object_pose__type_support.cpp
+[0.510s] -- Up-to-date: /home/huypq42/cp4_ws/install/object_pose_interfaces/include/object_pose_interfaces/object_pose_interfaces/srv/detail/get_object_pose__rosidl_typesupport_introspection_cpp.hpp
+[0.510s] -- Up-to-date: /home/huypq42/cp4_ws/install/object_pose_interfaces/lib/libobject_pose_interfaces__rosidl_typesupport_introspection_cpp.so
+[0.510s] -- Up-to-date: /home/huypq42/cp4_ws/install/object_pose_interfaces/lib/libobject_pose_interfaces__rosidl_typesupport_cpp.so
+[0.510s] -- Up-to-date: /home/huypq42/cp4_ws/install/object_pose_interfaces/share/object_pose_interfaces/environment/pythonpath.sh
+[0.510s] -- Up-to-date: /home/huypq42/cp4_ws/install/object_pose_interfaces/share/object_pose_interfaces/environment/pythonpath.dsv
+[0.510s] -- Up-to-date: /home/huypq42/cp4_ws/install/object_pose_interfaces/local/lib/python3.10/dist-packages/object_pose_interfaces-1.0.0-py3.10.egg-info
+[0.510s] -- Installing: /home/huypq42/cp4_ws/install/object_pose_interfaces/local/lib/python3.10/dist-packages/object_pose_interfaces-1.0.0-py3.10.egg-info/top_level.txt
+[0.510s] -- Installing: /home/huypq42/cp4_ws/install/object_pose_interfaces/local/lib/python3.10/dist-packages/object_pose_interfaces-1.0.0-py3.10.egg-info/SOURCES.txt
+[0.510s] -- Installing: /home/huypq42/cp4_ws/install/object_pose_interfaces/local/lib/python3.10/dist-packages/object_pose_interfaces-1.0.0-py3.10.egg-info/dependency_links.txt
+[0.510s] -- Installing: /home/huypq42/cp4_ws/install/object_pose_interfaces/local/lib/python3.10/dist-packages/object_pose_interfaces-1.0.0-py3.10.egg-info/PKG-INFO
+[0.510s] -- Up-to-date: /home/huypq42/cp4_ws/install/object_pose_interfaces/local/lib/python3.10/dist-packages/object_pose_interfaces
+[0.510s] -- Up-to-date: /home/huypq42/cp4_ws/install/object_pose_interfaces/local/lib/python3.10/dist-packages/object_pose_interfaces/object_pose_interfaces_s__rosidl_typesupport_c.cpython-310-x86_64-linux-gnu.so
+[0.510s] -- Up-to-date: /home/huypq42/cp4_ws/install/object_pose_interfaces/local/lib/python3.10/dist-packages/object_pose_interfaces/libobject_pose_interfaces__rosidl_generator_py.so
+[0.510s] -- Up-to-date: /home/huypq42/cp4_ws/install/object_pose_interfaces/local/lib/python3.10/dist-packages/object_pose_interfaces/_object_pose_interfaces_s.ep.rosidl_typesupport_c.c
+[0.510s] -- Up-to-date: /home/huypq42/cp4_ws/install/object_pose_interfaces/local/lib/python3.10/dist-packages/object_pose_interfaces/object_pose_interfaces_s__rosidl_typesupport_introspection_c.cpython-310-x86_64-linux-gnu.so
+[0.510s] -- Up-to-date: /home/huypq42/cp4_ws/install/object_pose_interfaces/local/lib/python3.10/dist-packages/object_pose_interfaces/object_pose_interfaces_s__rosidl_typesupport_fastrtps_c.cpython-310-x86_64-linux-gnu.so
+[0.510s] -- Up-to-date: /home/huypq42/cp4_ws/install/object_pose_interfaces/local/lib/python3.10/dist-packages/object_pose_interfaces/_object_pose_interfaces_s.ep.rosidl_typesupport_introspection_c.c
+[0.510s] -- Up-to-date: /home/huypq42/cp4_ws/install/object_pose_interfaces/local/lib/python3.10/dist-packages/object_pose_interfaces/__init__.py
+[0.510s] -- Up-to-date: /home/huypq42/cp4_ws/install/object_pose_interfaces/local/lib/python3.10/dist-packages/object_pose_interfaces/_object_pose_interfaces_s.ep.rosidl_typesupport_fastrtps_c.c
+[0.510s] -- Up-to-date: /home/huypq42/cp4_ws/install/object_pose_interfaces/local/lib/python3.10/dist-packages/object_pose_interfaces/srv
+[0.511s] -- Up-to-date: /home/huypq42/cp4_ws/install/object_pose_interfaces/local/lib/python3.10/dist-packages/object_pose_interfaces/srv/_get_object_pose_s.c
+[0.511s] -- Up-to-date: /home/huypq42/cp4_ws/install/object_pose_interfaces/local/lib/python3.10/dist-packages/object_pose_interfaces/srv/_get_object_pose.py
+[0.511s] -- Up-to-date: /home/huypq42/cp4_ws/install/object_pose_interfaces/local/lib/python3.10/dist-packages/object_pose_interfaces/srv/__init__.py
+[0.531s] Listing '/home/huypq42/cp4_ws/install/object_pose_interfaces/local/lib/python3.10/dist-packages/object_pose_interfaces'...
+[0.531s] Listing '/home/huypq42/cp4_ws/install/object_pose_interfaces/local/lib/python3.10/dist-packages/object_pose_interfaces/srv'...
+[0.534s] -- Up-to-date: /home/huypq42/cp4_ws/install/object_pose_interfaces/local/lib/python3.10/dist-packages/object_pose_interfaces/object_pose_interfaces_s__rosidl_typesupport_fastrtps_c.cpython-310-x86_64-linux-gnu.so
+[0.534s] -- Up-to-date: /home/huypq42/cp4_ws/install/object_pose_interfaces/local/lib/python3.10/dist-packages/object_pose_interfaces/object_pose_interfaces_s__rosidl_typesupport_introspection_c.cpython-310-x86_64-linux-gnu.so
+[0.534s] -- Up-to-date: /home/huypq42/cp4_ws/install/object_pose_interfaces/local/lib/python3.10/dist-packages/object_pose_interfaces/object_pose_interfaces_s__rosidl_typesupport_c.cpython-310-x86_64-linux-gnu.so
+[0.534s] -- Up-to-date: /home/huypq42/cp4_ws/install/object_pose_interfaces/lib/libobject_pose_interfaces__rosidl_generator_py.so
+[0.535s] -- Up-to-date: /home/huypq42/cp4_ws/install/object_pose_interfaces/share/ament_index/resource_index/rust_packages/object_pose_interfaces
+[0.535s] -- Up-to-date: /home/huypq42/cp4_ws/install/object_pose_interfaces/share/object_pose_interfaces/rust
+[0.535s] -- Up-to-date: /home/huypq42/cp4_ws/install/object_pose_interfaces/share/object_pose_interfaces/rust/Cargo.toml
+[0.535s] -- Up-to-date: /home/huypq42/cp4_ws/install/object_pose_interfaces/share/object_pose_interfaces/rust/src
+[0.535s] -- Up-to-date: /home/huypq42/cp4_ws/install/object_pose_interfaces/share/object_pose_interfaces/rust/src/lib.rs
+[0.535s] -- Up-to-date: /home/huypq42/cp4_ws/install/object_pose_interfaces/share/object_pose_interfaces/rust/src/srv.rs
+[0.535s] -- Up-to-date: /home/huypq42/cp4_ws/install/object_pose_interfaces/share/object_pose_interfaces/rust/src/srv
+[0.535s] -- Up-to-date: /home/huypq42/cp4_ws/install/object_pose_interfaces/share/object_pose_interfaces/rust/src/srv/rmw.rs
+[0.535s] -- Up-to-date: /home/huypq42/cp4_ws/install/object_pose_interfaces/share/object_pose_interfaces/rust/build.rs
+[0.535s] -- Up-to-date: /home/huypq42/cp4_ws/install/object_pose_interfaces/share/object_pose_interfaces/srv/GetObjectPose.idl
+[0.535s] -- Up-to-date: /home/huypq42/cp4_ws/install/object_pose_interfaces/share/object_pose_interfaces/srv/GetObjectPose.srv
+[0.535s] -- Up-to-date: /home/huypq42/cp4_ws/install/object_pose_interfaces/share/object_pose_interfaces/srv/GetObjectPose_Request.msg
+[0.535s] -- Up-to-date: /home/huypq42/cp4_ws/install/object_pose_interfaces/share/object_pose_interfaces/srv/GetObjectPose_Response.msg
+[0.535s] -- Up-to-date: /home/huypq42/cp4_ws/install/object_pose_interfaces/share/ament_index/resource_index/package_run_dependencies/object_pose_interfaces
+[0.535s] -- Up-to-date: /home/huypq42/cp4_ws/install/object_pose_interfaces/share/ament_index/resource_index/parent_prefix_path/object_pose_interfaces
+[0.535s] -- Up-to-date: /home/huypq42/cp4_ws/install/object_pose_interfaces/share/object_pose_interfaces/environment/ament_prefix_path.sh
+[0.535s] -- Up-to-date: /home/huypq42/cp4_ws/install/object_pose_interfaces/share/object_pose_interfaces/environment/ament_prefix_path.dsv
+[0.535s] -- Up-to-date: /home/huypq42/cp4_ws/install/object_pose_interfaces/share/object_pose_interfaces/environment/path.sh
+[0.535s] -- Up-to-date: /home/huypq42/cp4_ws/install/object_pose_interfaces/share/object_pose_interfaces/environment/path.dsv
+[0.535s] -- Up-to-date: /home/huypq42/cp4_ws/install/object_pose_interfaces/share/object_pose_interfaces/local_setup.bash
+[0.535s] -- Up-to-date: /home/huypq42/cp4_ws/install/object_pose_interfaces/share/object_pose_interfaces/local_setup.sh
+[0.535s] -- Up-to-date: /home/huypq42/cp4_ws/install/object_pose_interfaces/share/object_pose_interfaces/local_setup.zsh
+[0.535s] -- Up-to-date: /home/huypq42/cp4_ws/install/object_pose_interfaces/share/object_pose_interfaces/local_setup.dsv
+[0.535s] -- Installing: /home/huypq42/cp4_ws/install/object_pose_interfaces/share/object_pose_interfaces/package.dsv
+[0.535s] -- Up-to-date: /home/huypq42/cp4_ws/install/object_pose_interfaces/share/ament_index/resource_index/packages/object_pose_interfaces
+[0.535s] -- Up-to-date: /home/huypq42/cp4_ws/install/object_pose_interfaces/share/object_pose_interfaces/cmake/export_object_pose_interfaces__rosidl_generator_cExport.cmake
+[0.536s] -- Up-to-date: /home/huypq42/cp4_ws/install/object_pose_interfaces/share/object_pose_interfaces/cmake/export_object_pose_interfaces__rosidl_generator_cExport-noconfig.cmake
+[0.536s] -- Up-to-date: /home/huypq42/cp4_ws/install/object_pose_interfaces/share/object_pose_interfaces/cmake/export_object_pose_interfaces__rosidl_typesupport_fastrtps_cExport.cmake
+[0.536s] -- Up-to-date: /home/huypq42/cp4_ws/install/object_pose_interfaces/share/object_pose_interfaces/cmake/export_object_pose_interfaces__rosidl_typesupport_fastrtps_cExport-noconfig.cmake
+[0.536s] -- Up-to-date: /home/huypq42/cp4_ws/install/object_pose_interfaces/share/object_pose_interfaces/cmake/object_pose_interfaces__rosidl_typesupport_introspection_cExport.cmake
+[0.536s] -- Up-to-date: /home/huypq42/cp4_ws/install/object_pose_interfaces/share/object_pose_interfaces/cmake/object_pose_interfaces__rosidl_typesupport_introspection_cExport-noconfig.cmake
+[0.536s] -- Up-to-date: /home/huypq42/cp4_ws/install/object_pose_interfaces/share/object_pose_interfaces/cmake/object_pose_interfaces__rosidl_typesupport_cExport.cmake
+[0.536s] -- Up-to-date: /home/huypq42/cp4_ws/install/object_pose_interfaces/share/object_pose_interfaces/cmake/object_pose_interfaces__rosidl_typesupport_cExport-noconfig.cmake
+[0.536s] -- Up-to-date: /home/huypq42/cp4_ws/install/object_pose_interfaces/share/object_pose_interfaces/cmake/export_object_pose_interfaces__rosidl_generator_cppExport.cmake
+[0.536s] -- Up-to-date: /home/huypq42/cp4_ws/install/object_pose_interfaces/share/object_pose_interfaces/cmake/export_object_pose_interfaces__rosidl_typesupport_fastrtps_cppExport.cmake
+[0.536s] -- Up-to-date: /home/huypq42/cp4_ws/install/object_pose_interfaces/share/object_pose_interfaces/cmake/export_object_pose_interfaces__rosidl_typesupport_fastrtps_cppExport-noconfig.cmake
+[0.536s] -- Up-to-date: /home/huypq42/cp4_ws/install/object_pose_interfaces/share/object_pose_interfaces/cmake/object_pose_interfaces__rosidl_typesupport_introspection_cppExport.cmake
+[0.536s] -- Up-to-date: /home/huypq42/cp4_ws/install/object_pose_interfaces/share/object_pose_interfaces/cmake/object_pose_interfaces__rosidl_typesupport_introspection_cppExport-noconfig.cmake
+[0.536s] -- Up-to-date: /home/huypq42/cp4_ws/install/object_pose_interfaces/share/object_pose_interfaces/cmake/object_pose_interfaces__rosidl_typesupport_cppExport.cmake
+[0.536s] -- Up-to-date: /home/huypq42/cp4_ws/install/object_pose_interfaces/share/object_pose_interfaces/cmake/object_pose_interfaces__rosidl_typesupport_cppExport-noconfig.cmake
+[0.536s] -- Up-to-date: /home/huypq42/cp4_ws/install/object_pose_interfaces/share/object_pose_interfaces/cmake/export_object_pose_interfaces__rosidl_generator_pyExport.cmake
+[0.536s] -- Up-to-date: /home/huypq42/cp4_ws/install/object_pose_interfaces/share/object_pose_interfaces/cmake/export_object_pose_interfaces__rosidl_generator_pyExport-noconfig.cmake
+[0.536s] -- Up-to-date: /home/huypq42/cp4_ws/install/object_pose_interfaces/share/object_pose_interfaces/cmake/rosidl_cmake-extras.cmake
+[0.536s] -- Up-to-date: /home/huypq42/cp4_ws/install/object_pose_interfaces/share/object_pose_interfaces/cmake/ament_cmake_export_dependencies-extras.cmake
+[0.536s] -- Up-to-date: /home/huypq42/cp4_ws/install/object_pose_interfaces/share/object_pose_interfaces/cmake/ament_cmake_export_include_directories-extras.cmake
+[0.536s] -- Up-to-date: /home/huypq42/cp4_ws/install/object_pose_interfaces/share/object_pose_interfaces/cmake/ament_cmake_export_libraries-extras.cmake
+[0.536s] -- Up-to-date: /home/huypq42/cp4_ws/install/object_pose_interfaces/share/object_pose_interfaces/cmake/ament_cmake_export_targets-extras.cmake
+[0.536s] -- Up-to-date: /home/huypq42/cp4_ws/install/object_pose_interfaces/share/object_pose_interfaces/cmake/rosidl_cmake_export_typesupport_targets-extras.cmake
+[0.536s] -- Up-to-date: /home/huypq42/cp4_ws/install/object_pose_interfaces/share/object_pose_interfaces/cmake/rosidl_cmake_export_typesupport_libraries-extras.cmake
+[0.536s] -- Up-to-date: /home/huypq42/cp4_ws/install/object_pose_interfaces/share/object_pose_interfaces/cmake/object_pose_interfacesConfig.cmake
+[0.536s] -- Up-to-date: /home/huypq42/cp4_ws/install/object_pose_interfaces/share/object_pose_interfaces/cmake/object_pose_interfacesConfig-version.cmake
+[0.536s] -- Up-to-date: /home/huypq42/cp4_ws/install/object_pose_interfaces/share/object_pose_interfaces/package.xml
+[0.539s] Invoked command in '/home/huypq42/cp4_ws/build/object_pose_interfaces' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/huypq42/cp4_ws/install/object_pose_service:/home/huypq42/cp3_ws/install/object_pose_service:/home/huypq42/cp2_ws/install/object_pose_service:/opt/ros/humble CONDA_PROMPT_MODIFIER=(base) /usr/bin/cmake --build /home/huypq42/cp4_ws/build/object_pose_interfaces --target install -- -j20 -l20

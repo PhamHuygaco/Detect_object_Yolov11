@@ -1,0 +1,45 @@
+[0.008s] Invoking command in '/home/huypq42/cp4_ws/build/object_pose_interfaces': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/huypq42/cp3_ws/install/object_pose_service:/home/huypq42/cp2_ws/install/object_pose_service:/home/huypq42/cp4_ws/install/object_pose_service:/opt/ros/humble /usr/bin/cmake /home/huypq42/cp4_ws/src/object_pose_interfaces -DCMAKE_INSTALL_PREFIX=/home/huypq42/cp4_ws/install/object_pose_interfaces
+[0.009s] /usr/bin/cmake: /home/huypq42/anaconda3/lib/libcurl.so.4: no version information available (required by /usr/bin/cmake)
+[0.017s] -- Found ament_cmake: 1.3.14 (/opt/ros/humble/share/ament_cmake/cmake)
+[0.104s] -- Found rosidl_default_generators: 1.2.1 (/opt/ros/humble/share/rosidl_default_generators/cmake)
+[0.105s] -- Using all available rosidl_typesupport_c: rosidl_typesupport_fastrtps_c;rosidl_typesupport_introspection_c
+[0.106s] -- Found rosidl_adapter: 3.1.8 (/opt/ros/humble/share/rosidl_adapter/cmake)
+[0.126s] -- Using all available rosidl_typesupport_cpp: rosidl_typesupport_fastrtps_cpp;rosidl_typesupport_introspection_cpp
+[0.141s] -- Found geometry_msgs: 4.9.1 (/opt/ros/humble/share/geometry_msgs/cmake)
+[0.233s] [31mCMake Error at /opt/ros/humble/share/rosidl_adapter/cmake/rosidl_adapt_interfaces.cmake:59 (message):
+[0.233s]   execute_process(/home/huypq42/miniconda3/bin/python3 -m rosidl_adapter
+[0.233s]   --package-name object_pose_interfaces --arguments-file
+[0.233s]   /home/huypq42/cp4_ws/build/object_pose_interfaces/rosidl_adapter__arguments__object_pose_interfaces.json
+[0.233s]   --output-dir
+[0.233s]   /home/huypq42/cp4_ws/build/object_pose_interfaces/rosidl_adapter/object_pose_interfaces
+[0.233s]   --output-file
+[0.233s]   /home/huypq42/cp4_ws/build/object_pose_interfaces/rosidl_adapter/object_pose_interfaces.idls)
+[0.233s]   returned error code 1:
+[0.233s] 
+[0.233s]   Traceback (most recent call last):
+[0.233s] 
+[0.233s]     File "/home/huypq42/miniconda3/lib/python3.10/runpy.py", line 196, in _run_module_as_main
+[0.233s]       return _run_code(code, main_globals, None,
+[0.233s]     File "/home/huypq42/miniconda3/lib/python3.10/runpy.py", line 86, in _run_code
+[0.234s]       exec(code, run_globals)
+[0.234s]     File "/opt/ros/humble/local/lib/python3.10/dist-packages/rosidl_adapter/__main__.py", line 19, in <module>
+[0.234s]       sys.exit(main())
+[0.234s]     File "/opt/ros/humble/local/lib/python3.10/dist-packages/rosidl_adapter/main.py", line 53, in main
+[0.234s]       abs_idl_file = convert_to_idl(
+[0.234s]     File "/opt/ros/humble/local/lib/python3.10/dist-packages/rosidl_adapter/__init__.py", line 23, in convert_to_idl
+[0.234s]       from rosidl_adapter.srv import convert_srv_to_idl
+[0.234s]     File "/opt/ros/humble/local/lib/python3.10/dist-packages/rosidl_adapter/srv/__init__.py", line 16, in <module>
+[0.234s]       from rosidl_adapter.resource import expand_template
+[0.234s]     File "/opt/ros/humble/local/lib/python3.10/dist-packages/rosidl_adapter/resource/__init__.py", line 19, in <module>
+[0.234s]       import em
+[0.234s] 
+[0.234s]   ModuleNotFoundError: No module named 'em'
+[0.234s] 
+[0.234s] Call Stack (most recent call first):
+[0.234s]   /opt/ros/humble/share/rosidl_cmake/cmake/rosidl_generate_interfaces.cmake:130 (rosidl_adapt_interfaces)
+[0.234s]   CMakeLists.txt:8 (rosidl_generate_interfaces)
+[0.234s] 
+[0.234s] [0m
+[0.234s] -- Configuring incomplete, errors occurred!
+[0.234s] See also "/home/huypq42/cp4_ws/build/object_pose_interfaces/CMakeFiles/CMakeOutput.log".
+[0.238s] Invoked command in '/home/huypq42/cp4_ws/build/object_pose_interfaces' returned '1': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/huypq42/cp3_ws/install/object_pose_service:/home/huypq42/cp2_ws/install/object_pose_service:/home/huypq42/cp4_ws/install/object_pose_service:/opt/ros/humble /usr/bin/cmake /home/huypq42/cp4_ws/src/object_pose_interfaces -DCMAKE_INSTALL_PREFIX=/home/huypq42/cp4_ws/install/object_pose_interfaces

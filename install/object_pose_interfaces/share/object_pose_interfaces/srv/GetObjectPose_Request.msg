@@ -1,0 +1,3 @@
+string camera_type
+string class_label
+string serial_number

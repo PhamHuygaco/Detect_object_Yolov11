@@ -1,0 +1,33 @@
+running egg_info
+writing ../../build/object_pose_service/object_pose_service.egg-info/PKG-INFO
+writing dependency_links to ../../build/object_pose_service/object_pose_service.egg-info/dependency_links.txt
+writing entry points to ../../build/object_pose_service/object_pose_service.egg-info/entry_points.txt
+writing requirements to ../../build/object_pose_service/object_pose_service.egg-info/requires.txt
+writing top-level names to ../../build/object_pose_service/object_pose_service.egg-info/top_level.txt
+reading manifest file '../../build/object_pose_service/object_pose_service.egg-info/SOURCES.txt'
+writing manifest file '../../build/object_pose_service/object_pose_service.egg-info/SOURCES.txt'
+running build
+running build_py
+copying object_pose_service/realsense_camera.py -> /home/huypq42/cp5_ws/build/object_pose_service/build/lib/object_pose_service
+copying object_pose_service/yolo_detector.py -> /home/huypq42/cp5_ws/build/object_pose_service/build/lib/object_pose_service
+copying object_pose_service/pose_estimators.py -> /home/huypq42/cp5_ws/build/object_pose_service/build/lib/object_pose_service
+copying object_pose_service/perception_node.py -> /home/huypq42/cp5_ws/build/object_pose_service/build/lib/object_pose_service
+running install
+running install_lib
+copying /home/huypq42/cp5_ws/build/object_pose_service/build/lib/object_pose_service/realsense_camera.py -> /home/huypq42/cp5_ws/install/object_pose_service/lib/python3.10/site-packages/object_pose_service
+copying /home/huypq42/cp5_ws/build/object_pose_service/build/lib/object_pose_service/yolo_detector.py -> /home/huypq42/cp5_ws/install/object_pose_service/lib/python3.10/site-packages/object_pose_service
+copying /home/huypq42/cp5_ws/build/object_pose_service/build/lib/object_pose_service/pose_estimators.py -> /home/huypq42/cp5_ws/install/object_pose_service/lib/python3.10/site-packages/object_pose_service
+copying /home/huypq42/cp5_ws/build/object_pose_service/build/lib/object_pose_service/perception_node.py -> /home/huypq42/cp5_ws/install/object_pose_service/lib/python3.10/site-packages/object_pose_service
+byte-compiling /home/huypq42/cp5_ws/install/object_pose_service/lib/python3.10/site-packages/object_pose_service/realsense_camera.py to realsense_camera.cpython-310.pyc
+byte-compiling /home/huypq42/cp5_ws/install/object_pose_service/lib/python3.10/site-packages/object_pose_service/yolo_detector.py to yolo_detector.cpython-310.pyc
+byte-compiling /home/huypq42/cp5_ws/install/object_pose_service/lib/python3.10/site-packages/object_pose_service/pose_estimators.py to pose_estimators.cpython-310.pyc
+byte-compiling /home/huypq42/cp5_ws/install/object_pose_service/lib/python3.10/site-packages/object_pose_service/perception_node.py to perception_node.cpython-310.pyc
+running install_data
+copying launch/perception.launch.py -> /home/huypq42/cp5_ws/install/object_pose_service/share/object_pose_service/launch
+copying config/cameras.yaml -> /home/huypq42/cp5_ws/install/object_pose_service/share/object_pose_service/config
+running install_egg_info
+removing '/home/huypq42/cp5_ws/install/object_pose_service/lib/python3.10/site-packages/object_pose_service-1.0.0-py3.10.egg-info' (and everything under it)
+Copying ../../build/object_pose_service/object_pose_service.egg-info to /home/huypq42/cp5_ws/install/object_pose_service/lib/python3.10/site-packages/object_pose_service-1.0.0-py3.10.egg-info
+running install_scripts
+Installing perception_node script to /home/huypq42/cp5_ws/install/object_pose_service/lib/object_pose_service
+writing list of installed files to '/home/huypq42/cp5_ws/build/object_pose_service/install.log'

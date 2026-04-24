@@ -1,0 +1,4 @@
+srv/GetObjectPose.idl
+srv/GetObjectPose.srv
+srv/GetObjectPose_Request.msg
+srv/GetObjectPose_Response.msg

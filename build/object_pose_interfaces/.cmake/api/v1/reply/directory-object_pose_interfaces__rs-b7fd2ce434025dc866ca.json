@@ -1,0 +1,14 @@
+{
+	"backtraceGraph" : 
+	{
+		"commands" : [],
+		"files" : [],
+		"nodes" : []
+	},
+	"installers" : [],
+	"paths" : 
+	{
+		"build" : "object_pose_interfaces__rs",
+		"source" : "/home/huypq42/cp4_ws/build/object_pose_interfaces/object_pose_interfaces__rs"
+	}
+}

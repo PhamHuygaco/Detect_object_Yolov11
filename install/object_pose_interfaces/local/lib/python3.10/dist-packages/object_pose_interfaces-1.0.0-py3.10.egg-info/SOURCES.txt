@@ -1,0 +1,8 @@
+setup.py
+object_pose_interfaces/__init__.py
+object_pose_interfaces.egg-info/PKG-INFO
+object_pose_interfaces.egg-info/SOURCES.txt
+object_pose_interfaces.egg-info/dependency_links.txt
+object_pose_interfaces.egg-info/top_level.txt
+object_pose_interfaces/srv/__init__.py
+object_pose_interfaces/srv/_get_object_pose.py

@@ -1,0 +1,258 @@
+{
+	"configurations" : 
+	[
+		{
+			"directories" : 
+			[
+				{
+					"build" : ".",
+					"childIndexes" : 
+					[
+						1,
+						2
+					],
+					"hasInstallRule" : true,
+					"jsonFile" : "directory-.-66341054405b510eb22d.json",
+					"minimumCMakeVersion" : 
+					{
+						"string" : "3.12"
+					},
+					"projectIndex" : 0,
+					"source" : ".",
+					"targetIndexes" : 
+					[
+						0,
+						1,
+						2,
+						3,
+						5,
+						6,
+						7,
+						8,
+						9,
+						10,
+						11,
+						12,
+						13,
+						14,
+						15,
+						17,
+						18
+					]
+				},
+				{
+					"build" : "object_pose_interfaces__py",
+					"jsonFile" : "directory-object_pose_interfaces__py-646cc00a10ca3224c4a7.json",
+					"minimumCMakeVersion" : 
+					{
+						"string" : "3.12"
+					},
+					"parentIndex" : 0,
+					"projectIndex" : 0,
+					"source" : "/home/huypq42/cp4_ws/build/object_pose_interfaces/object_pose_interfaces__py",
+					"targetIndexes" : 
+					[
+						4
+					]
+				},
+				{
+					"build" : "object_pose_interfaces__rs",
+					"jsonFile" : "directory-object_pose_interfaces__rs-b7fd2ce434025dc866ca.json",
+					"minimumCMakeVersion" : 
+					{
+						"string" : "3.12"
+					},
+					"parentIndex" : 0,
+					"projectIndex" : 0,
+					"source" : "/home/huypq42/cp4_ws/build/object_pose_interfaces/object_pose_interfaces__rs",
+					"targetIndexes" : 
+					[
+						16
+					]
+				}
+			],
+			"name" : "",
+			"projects" : 
+			[
+				{
+					"directoryIndexes" : 
+					[
+						0,
+						1,
+						2
+					],
+					"name" : "object_pose_interfaces",
+					"targetIndexes" : 
+					[
+						0,
+						1,
+						2,
+						3,
+						4,
+						5,
+						6,
+						7,
+						8,
+						9,
+						10,
+						11,
+						12,
+						13,
+						14,
+						15,
+						16,
+						17,
+						18
+					]
+				}
+			],
+			"targets" : 
+			[
+				{
+					"directoryIndex" : 0,
+					"id" : "ament_cmake_python_build_object_pose_interfaces_egg::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-ament_cmake_python_build_object_pose_interfaces_egg-bbc4ff93e936be9607c7.json",
+					"name" : "ament_cmake_python_build_object_pose_interfaces_egg",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "ament_cmake_python_copy_object_pose_interfaces::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-ament_cmake_python_copy_object_pose_interfaces-858bbe884ca1c6fe798b.json",
+					"name" : "ament_cmake_python_copy_object_pose_interfaces",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "object_pose_interfaces::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-object_pose_interfaces-5324d4246f348c82f721.json",
+					"name" : "object_pose_interfaces",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "object_pose_interfaces__cpp::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-object_pose_interfaces__cpp-ae6e2a583935269ccd6a.json",
+					"name" : "object_pose_interfaces__cpp",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 1,
+					"id" : "object_pose_interfaces__py::@d71a8afe97b15524de74",
+					"jsonFile" : "target-object_pose_interfaces__py-98d7d7164ec608826729.json",
+					"name" : "object_pose_interfaces__py",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "object_pose_interfaces__rosidl_generator_c::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-object_pose_interfaces__rosidl_generator_c-e9d4053e237c5ff60ae3.json",
+					"name" : "object_pose_interfaces__rosidl_generator_c",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "object_pose_interfaces__rosidl_generator_py::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-object_pose_interfaces__rosidl_generator_py-eca11d9bc243d8906a32.json",
+					"name" : "object_pose_interfaces__rosidl_generator_py",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "object_pose_interfaces__rosidl_typesupport_c::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-object_pose_interfaces__rosidl_typesupport_c-fc4784e701d20df26a5e.json",
+					"name" : "object_pose_interfaces__rosidl_typesupport_c",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "object_pose_interfaces__rosidl_typesupport_c__pyext::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-object_pose_interfaces__rosidl_typesupport_c__pyext-605dd5252a665a37b907.json",
+					"name" : "object_pose_interfaces__rosidl_typesupport_c__pyext",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "object_pose_interfaces__rosidl_typesupport_cpp::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-object_pose_interfaces__rosidl_typesupport_cpp-de0ac494464c205d8d30.json",
+					"name" : "object_pose_interfaces__rosidl_typesupport_cpp",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "object_pose_interfaces__rosidl_typesupport_fastrtps_c::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-object_pose_interfaces__rosidl_typesupport_fastrtps_c-98855e50cbb24a5850b0.json",
+					"name" : "object_pose_interfaces__rosidl_typesupport_fastrtps_c",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "object_pose_interfaces__rosidl_typesupport_fastrtps_c__pyext::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-object_pose_interfaces__rosidl_typesupport_fastrtps_c__pyext-09b026c1a7daf1c0acd7.json",
+					"name" : "object_pose_interfaces__rosidl_typesupport_fastrtps_c__pyext",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "object_pose_interfaces__rosidl_typesupport_fastrtps_cpp::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-object_pose_interfaces__rosidl_typesupport_fastrtps_cpp-a6df29ba75da59164325.json",
+					"name" : "object_pose_interfaces__rosidl_typesupport_fastrtps_cpp",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "object_pose_interfaces__rosidl_typesupport_introspection_c::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-object_pose_interfaces__rosidl_typesupport_introspection_c-47ce8e32affd79b18018.json",
+					"name" : "object_pose_interfaces__rosidl_typesupport_introspection_c",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "object_pose_interfaces__rosidl_typesupport_introspection_c__pyext::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-object_pose_interfaces__rosidl_typesupport_introspection_c__pyext-f0b433f33b5ba1b33aff.json",
+					"name" : "object_pose_interfaces__rosidl_typesupport_introspection_c__pyext",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "object_pose_interfaces__rosidl_typesupport_introspection_cpp::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-object_pose_interfaces__rosidl_typesupport_introspection_cpp-767fc1463c84f220cd95.json",
+					"name" : "object_pose_interfaces__rosidl_typesupport_introspection_cpp",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 2,
+					"id" : "object_pose_interfaces__rs::@8edda0aa717f2df34f35",
+					"jsonFile" : "target-object_pose_interfaces__rs-ee633535bfdd044e8eda.json",
+					"name" : "object_pose_interfaces__rs",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "object_pose_interfaces_uninstall::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-object_pose_interfaces_uninstall-1c740164076789031225.json",
+					"name" : "object_pose_interfaces_uninstall",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "uninstall::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-uninstall-5c446132ae91f6aba3f1.json",
+					"name" : "uninstall",
+					"projectIndex" : 0
+				}
+			]
+		}
+	],
+	"kind" : "codemodel",
+	"paths" : 
+	{
+		"build" : "/home/huypq42/cp4_ws/build/object_pose_interfaces",
+		"source" : "/home/huypq42/cp4_ws/src/object_pose_interfaces"
+	},
+	"version" : 
+	{
+		"major" : 2,
+		"minor" : 3
+	}
+}

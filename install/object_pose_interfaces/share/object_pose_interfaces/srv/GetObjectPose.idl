@@ -1,0 +1,32 @@
+// generated from rosidl_adapter/resource/srv.idl.em
+// with input from object_pose_interfaces/srv/GetObjectPose.srv
+// generated code does not contain a copyright notice
+
+#include "geometry_msgs/msg/Point.idl"
+
+module object_pose_interfaces {
+  module srv {
+    struct GetObjectPose_Request {
+      string camera_type;
+
+      string class_label;
+
+      string serial_number;
+    };
+    struct GetObjectPose_Response {
+      boolean success;
+
+      string class_label;
+
+      string camera_name;
+
+      string serial_number;
+
+      string axis;
+
+      geometry_msgs::msg::Point center;
+
+      string error_message;
+    };
+  };
+};

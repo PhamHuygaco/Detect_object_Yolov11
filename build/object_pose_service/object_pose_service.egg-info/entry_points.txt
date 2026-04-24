@@ -1,0 +1,3 @@
+[console_scripts]
+perception_node = object_pose_service.perception_node:main
+

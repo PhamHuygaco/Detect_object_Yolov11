@@ -1,0 +1,6 @@
+{
+  "package_name": "object_pose_interfaces",
+  "non_idl_tuples": [
+    "/home/huypq42/cp4_ws/src/object_pose_interfaces:srv/GetObjectPose.srv"
+  ]
+}
